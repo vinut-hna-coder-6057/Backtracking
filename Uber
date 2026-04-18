@@ -1,0 +1,40 @@
+🟢 Uber — Backtracking (Route Planning)
+🧠 Idea
+
+Use backtracking to explore multiple route combinations and choose the best one
+
+📍 Where
+Multi-stop routes
+Driver-passenger matching
+🎯 Scenario
+
+👉 “Find best route with multiple pickups and drop-offs”
+
+⚙️ How It Works
+Try different route orders (A → B → C, A → C → B, etc.)
+Calculate cost/time for each route
+If route is inefficient → backtrack and try another
+
+👉 Try → Evaluate → Backtrack
+
+💡 Example
+Stops: A, B, C
+
+Routes:
+A → B → C ✅ (short time)
+A → C → B ❌ (long time → backtrack)
+🧾 Pseudocode
+function findRoute(currentRoute):
+
+    if all stops visited:
+        update best route
+        return
+
+    for each next stop:
+        if valid:
+            add stop
+            findRoute(updated route)
+            remove stop (backtrack)
+🎯 Key Insight
+
+👉 Backtracking helps explore all possible routes and eliminate inefficient paths early
