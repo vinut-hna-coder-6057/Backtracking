@@ -1,0 +1,41 @@
+🟢 Microsoft — Backtracking (Compilers & Code Tools)
+
+🧠 Idea
+
+Use backtracking to explore different parsing paths and validate correct syntax
+
+📍 Where
+Compilers
+Code editors (Visual Studio, VS Code)
+Syntax checking & parsing
+🎯 Scenario
+
+👉 “Determine correct way to parse code with multiple interpretations”
+
+⚙️ How It Works
+Try one way to parse code
+Check if it follows syntax rules
+If invalid → backtrack and try another interpretation
+
+👉 Try → Validate → Backtrack
+
+💡 Example
+Expression: a + b * c
+
+Try:
+(a + b) * c ❌ (invalid precedence) → backtrack  
+a + (b * c) ✅ (correct)
+🧾 Pseudocode
+function parse(code):
+
+    if valid syntax:
+        return true
+
+    for each possible interpretation:
+        if parse(next part):
+            return true
+
+    return false
+🎯 Key Insight
+
+👉 Backtracking helps compiler explore multiple interpretations and reject invalid syntax paths
