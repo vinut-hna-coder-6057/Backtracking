@@ -1,0 +1,47 @@
+🟢 Google — Backtracking (Autocomplete / Word Generation)
+🧠 Idea
+
+Use backtracking to generate valid word combinations step by step
+
+📍 Where
+Search autocomplete (typing suggestions)
+
+Input prediction
+🎯 Scenario
+
+👉 User types: "go"
+
+👉 Google suggests:
+
+google, goal, gone, good
+
+⚙️ How It Works
+Start with prefix "go"
+Try adding characters:
+"goo" → continue
+"gol" → invalid → backtrack ❌
+Explore only valid paths
+
+👉 Try → Check → Backtrack
+
+💡 Example (Simple)
+Prefix: "go"
+
+Try:
+go + o → "goo" ✅  
+go + l → "gol" ❌ (no word) → backtrack  
+go + a → "goa" → "goal" ✅
+🧾 Pseudocode
+function generate(prefix):
+
+    if prefix is valid word:
+        add to result
+
+    for each character c:
+        if prefix + c is valid prefix:
+            generate(prefix + c)
+        else:
+            skip (backtrack)
+🎯 Key Insight
+
+👉 Backtracking avoids exploring invalid paths and generates only valid suggestions
