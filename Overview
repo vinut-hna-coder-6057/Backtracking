@@ -1,0 +1,52 @@
+🚀 Backtracking — Overview
+
+🧠 What is Backtracking?
+
+Backtracking is a technique to explore all possible solutions and discard invalid ones early
+
+👉 Try → Check → Backtrack → Try next
+
+🎯 When to Use
+
+Use backtracking when:
+
+You need all possible combinations / solutions
+The problem has constraints
+A solution must be built step-by-step
+⚙️ How It Works
+Choose an option
+Check if it is valid
+If valid → continue
+If invalid → backtrack (undo choice)
+💡 Common Problems
+Permutations
+Combinations
+Subsets
+N-Queens
+Sudoku
+Path finding
+🧾 Template (Pseudocode)
+function backtrack(state):
+
+    if solution found:
+        add to result
+        return
+
+    for each choice:
+        if valid:
+            choose
+            backtrack(next state)
+            undo choice (backtrack)
+⚡ Key Insight
+
+👉 Backtracking avoids unnecessary work by pruning invalid paths early
+
+🔥 Advantages
+
+Finds all valid solutions
+Works well for constraint problems
+Easy to implement using recursion
+
+⚠️ Disadvantages
+Can be slow (exponential time)
+Needs optimization (pruning)
