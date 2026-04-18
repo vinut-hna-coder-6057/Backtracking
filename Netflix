@@ -1,0 +1,36 @@
+Netflix — Recommendation Experiments
+
+📍 Where
+A/B testing combinations
+Content arrangement
+🎯 Scenario
+
+👉 “Try different recommendation combinations”
+
+🔥 One Line
+
+👉 Netflix uses backtracking to test multiple combinations for better recommendations 🚀
+
+🧠 When Backtracking is Used
+
+👉 When:
+
+Need all possible solutions
+Constraints must be checked
+
+Brute force with pruning
+⚡ Common Problems (Interview + Real)
+Permutations
+Combinations
+N-Queens
+Sudoku
+Subsets
+
+🔥 Final Takeaway
+
+👉 Backtracking is used when:
+
+Problem requires exploration + validation
+🔚 One-Line Summary
+
+👉 Top companies use backtracking to explore all valid combinations efficiently under constraints by eliminating invalid paths early 🚀
