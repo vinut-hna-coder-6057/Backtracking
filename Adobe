@@ -1,0 +1,44 @@
+🟢 Adobe — Backtracking (Auto Layout & Design Tools)
+
+🧠 Idea
+
+Use backtracking to generate valid layouts by trying different placements and avoiding conflicts
+
+📍 Where
+Auto layout features
+Smart alignment (Photoshop, Illustrator)
+Template-based design
+🎯 Scenario
+
+👉 “Place elements (image, text, button) without overlap”
+
+⚙️ How It Works
+Try different positions for elements
+Check constraints (no overlap, proper spacing)
+If invalid → backtrack and try another arrangement
+
+👉 Try → Validate → Backtrack
+
+💡 Example
+Positions: A, B, C
+
+Try:
+Image → A  
+Text → A ❌ (overlap) → backtrack  
+
+Text → B ✅  
+Button → C ✅
+🧾 Pseudocode
+function layout(elements):
+
+    if all elements placed:
+        return valid layout
+
+    for each position:
+        if valid:
+            place element
+            layout(next)
+            remove element (backtrack)
+🎯 Key Insight
+
+👉 Backtracking explores multiple layouts and eliminates invalid arrangements early
