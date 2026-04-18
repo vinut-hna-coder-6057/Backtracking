@@ -1,0 +1,42 @@
+🟢 Meta — Backtracking (Content Moderation)
+🧠 Idea
+
+Use backtracking to check multiple pattern variations in user content
+
+📍 Where
+Content moderation (comments, posts)
+Spam / harmful content detection
+🎯 Scenario
+
+👉 Detect harmful words even if modified (e.g., "b@dword")
+
+⚙️ How It Works
+Try matching different character patterns
+If match fails → backtrack and try another possibility
+Stop when valid pattern is found
+
+👉 Try → Check → Backtrack
+
+💡 Example
+Message: "b@dword"
+
+Try:
+b == b ✅  
+@ ≈ a ✅  
+d == d ✅  
+→ Match "badword" ✅
+🧾 Pseudocode
+function check(message, index):
+
+    if match found:
+        return true
+
+    for each possible pattern:
+        if matches:
+            if check(next index):
+                return true
+
+    return false
+🎯 Key Insight
+
+👉 Backtracking helps explore different possibilities and detect patterns even when they are modified
