@@ -1,0 +1,41 @@
+🟢 Airbnb — Backtracking (Booking Combinations)
+
+🧠 Idea
+
+Use backtracking to explore valid date combinations for booking under constraints
+
+📍 Where
+Multi-date booking
+Availability checking
+🎯 Scenario
+
+👉 “Find valid continuous dates for a stay”
+
+⚙️ How It Works
+Try different date combinations
+Check if all selected dates are available
+If any date is unavailable → backtrack and try another combination
+
+👉 Try → Validate → Backtrack
+
+💡 Example
+Dates: [1, 2, 3, 4]
+
+Try:
+[1,2,3] → available ✅  
+[2,3,4] → date 3 unavailable ❌ → backtrack
+🧾 Pseudocode
+function book(dates):
+
+    if valid combination:
+        add to result
+        return
+
+    for each next date:
+        if available:
+            choose date
+            book(next)
+            remove date (backtrack)
+🎯 Key Insight
+
+👉 Backtracking ensures only valid date combinations are considered by pruning invalid ones early
